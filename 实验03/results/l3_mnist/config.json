@@ -1,0 +1,16 @@
+{
+  "epochs": 5,
+  "lr": 0.001,
+  "batch_size": 32,
+  "seed": 42,
+  "device": "cpu",
+  "out": "..\\results\\l3_mnist",
+  "smoke": false,
+  "dataset": "mnist",
+  "hidden": 16,
+  "data_root": "..\\..\\.tmp\\lab_data",
+  "download": true,
+  "train_limit": 5000,
+  "python": "3.12.5",
+  "torch": "2.15.0+cpu"
+}

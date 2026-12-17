@@ -1,0 +1,5 @@
+﻿run,task,hidden,layers,seq_len,epochs,batch_size,smoke,best_epoch,test_loss,test_accuracy,test_perplexity,parameters
+l3_iris16,iris,16,,,100,32,False,100,0.2987624406814575,0.9,,131
+l3_iris32,iris,32,,,100,32,False,100,0.2627490758895874,0.9,,259
+l3_mnist,mnist,16,,,5,32,False,5,0.16833158742785453,0.9498,,9930
+l3_cifar,cifar10,16,,,5,32,False,5,1.4337785551071167,0.4801,,10218

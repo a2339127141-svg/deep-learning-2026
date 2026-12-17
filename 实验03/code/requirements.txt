@@ -1,0 +1,7 @@
+# 已在 Python 3.12 / macOS ARM64 / CPU 环境验证。
+# 其他平台需使用该平台可安装的相容 torch 与 torchvision 配对版本。
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.4
+matplotlib==3.11.2
+scikit-learn==1.9.1

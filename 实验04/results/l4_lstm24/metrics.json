@@ -1,0 +1,17 @@
+{
+  "best_epoch": 10,
+  "best_val_loss": 0.4638790639780335,
+  "test_loss": 0.4404402805156395,
+  "test_accuracy": 0.898224043715847,
+  "smoke": false,
+  "train_samples": 284,
+  "val_samples": 59,
+  "test_samples": 61,
+  "parameters": 36534,
+  "test_perplexity": 1.553390995761994,
+  "unknown_rates": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

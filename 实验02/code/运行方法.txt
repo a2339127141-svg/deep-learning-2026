@@ -1,0 +1,32 @@
+在本目录打开终端，使用 Python 3.12；先补全对应实验的 TODO。
+安装依赖：python -m pip install -r requirements.txt
+检查环境：python check_environment.py
+调试时可加 --smoke；正式实验去掉它。每次运行用不同 --out 目录。
+以下各命令均为一整行；默认 CPU。数据首次下载需要网络。
+
+实验一
+python lab1.py --lr 0.01 --out outputs/l1_lr001
+python lab1.py --lr 0.1 --out outputs/l1_lr01
+python lab1.py --lr 0.5 --out outputs/l1_lr05
+
+实验二
+python lab2.py --task regression --out outputs/l2_reg_base
+python lab2.py --task regression --lr 0.1 --out outputs/l2_reg_lr
+python lab2.py --task regression --batch-size 128 --out outputs/l2_reg_batch
+python lab2.py --task binary --out outputs/l2_bin_base
+python lab2.py --task binary --lr 0.1 --out outputs/l2_bin_lr
+python lab2.py --task binary --batch-size 128 --out outputs/l2_bin_batch
+
+实验三
+python lab3.py --dataset iris --epochs 100 --out outputs/l3_iris16
+python lab3.py --dataset iris --epochs 100 --hidden 32 --out outputs/l3_iris32
+python lab3.py --dataset mnist --download --out outputs/l3_mnist
+python lab3.py --dataset cifar10 --download --out outputs/l3_cifar
+已有完整 data 目录时，可去掉 --download。图像 --smoke 使用人工数据，仅供调试。
+
+实验四
+python lab4.py --model rnn --out outputs/l4_rnn24
+python lab4.py --model lstm --out outputs/l4_lstm24
+python lab4.py --model lstm --seq-len 48 --out outputs/l4_lstm48
+
+将正式运行的各组输出目录放入提交材料的 results 文件夹，去掉其中的 best.pt。

@@ -1,0 +1,12 @@
+{
+  "epochs": 30,
+  "lr": 0.1,
+  "batch_size": 32,
+  "seed": 42,
+  "device": "cpu",
+  "out": "..\\results\\l2_bin_lr",
+  "smoke": false,
+  "task": "binary",
+  "python": "3.12.5",
+  "torch": "2.15.0+cpu"
+}
